@@ -23,7 +23,7 @@ X out the window
 
 # Step 2:
 
-Add C:\mingw to your path
+Add `C:\MinGw\bin` to your path
 - Open CMD
 - Type:
 ```
@@ -38,4 +38,4 @@ setx path "%path%;C:\MinGw\bin"
 
 # You're Done!
 
-You can now use "Git CMD" accessible through the applications menu.  Now follow instructions in the README.md
+You can now use "Git CMD" accessible through the applications menu.  Now follow instructions in the `README.md`
