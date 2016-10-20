@@ -1,0 +1,41 @@
+# To compile & edit on windows:
+
+- download [mingw](https://sourceforge.net/projects/mingw/files/latest/download?source=files)
+- run the downloaded file
+
+# Mingw installation manager:
+
+Check off the following:
+- mingw-developer-toolkit
+- mingw32-base
+- mingw32-gcc-g++
+- msys-base
+
+Click the following:
+- Installation -> Apply Changes
+- Apply
+
+Now this may take a while....
+
+When it says "All changes were applied successfully", click "Close"
+
+X out the window
+
+# Step 2:
+
+Add C:\mingw to your path
+- Open CMD
+- Type:
+```
+setx path "%path%;C:\MinGw\bin"
+```
+- Press enter
+
+# Step 3
+
+- download [git](https://git-scm.com/download/win)
+- run the installer and don't change any of the settings
+
+# You're Done!
+
+You can now use "Git CMD" accessible through the applications menu.  Now follow instructions in the README.md
