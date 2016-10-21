@@ -40,6 +40,13 @@ setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 - [Download](https://atom-installer.github.com/v1.11.2/AtomSetup.exe?s=1476745791&ext=.exe)
 - Run Setup
 
+# Almost Done
+- Open "Git Bash" from the application menu
+- Type the following command:
+```
+mingw-get install msys-wget
+```
+
 # You're Done!
 
 You can now use "Git Bash" accessible through the applications menu.  Now follow instructions in the `README.md`
