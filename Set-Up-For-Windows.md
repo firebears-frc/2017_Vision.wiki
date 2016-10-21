@@ -27,7 +27,7 @@ Add `C:\MinGw\bin` to your path
 - Open CMD
 - Type:
 ```
-setx path "%path%;C:\MinGw\bin"
+setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 ```
 - Press enter
 
