@@ -36,8 +36,8 @@ setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 - download [git](https://git-scm.com/download/win)
 - run the installer and don't change any of the settings
 
-# Get Gedit
-- [Download](http://gedit.en.softonic.com/download#)
+# Get Atom Text Editor
+- [Download](https://atom-installer.github.com/v1.11.2/AtomSetup.exe?s=1476745791&ext=.exe)
 - Run Setup
 
 # You're Done!
