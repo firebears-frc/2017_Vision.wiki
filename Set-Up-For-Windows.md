@@ -42,4 +42,4 @@ setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 
 # You're Done!
 
-You can now use "Git CMD" accessible through the applications menu.  Now follow instructions in the `README.md`
+You can now use "Git Bash" accessible through the applications menu.  Now follow instructions in the `README.md`
