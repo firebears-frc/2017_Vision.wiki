@@ -42,9 +42,12 @@ setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 
 # Almost Done
 - Open "Git Bash" from the application menu
-- Type the following command:
+- Type the following commands:
 ```
 mingw-get install msys-wget
+```
+```
+mingw-get install msys-unzip
 ```
 
 # You're Done!
