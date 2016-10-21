@@ -49,6 +49,9 @@ mingw-get install msys-wget
 ```
 mingw-get install msys-unzip
 ```
+```
+mingw-get install msys-zlib
+```
 
 # You're Done!
 
