@@ -36,6 +36,10 @@ setx path "C:\MinGw\bin;C:\MinGW\msys\1.0\bin"
 - download [git](https://git-scm.com/download/win)
 - run the installer and don't change any of the settings
 
+# Get Gedit
+- [Download](http://gedit.en.softonic.com/download#)
+- Run Setup
+
 # You're Done!
 
 You can now use "Git CMD" accessible through the applications menu.  Now follow instructions in the `README.md`
